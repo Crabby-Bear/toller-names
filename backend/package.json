@@ -1,0 +1,23 @@
+{
+  "name": "toller-names-backend",
+  "version": "1.0.0",
+  "description": "Toller Names backend API",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seed": "node scripts/seed.js",
+    "fetch-images": "node scripts/fetch-images.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "@fastify/cookie": "^9.3.1",
+    "@fastify/session": "^10.9.0",
+    "@fastify/static": "^7.0.4",
+    "argon2": "^0.40.3",
+    "better-sqlite3": "^9.4.3",
+    "dotenv": "^16.4.5",
+    "fastify": "^4.27.0"
+  }
+}
